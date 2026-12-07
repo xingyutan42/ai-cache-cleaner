@@ -1,0 +1,24 @@
+# Local personal notes & playbooks (NEVER commit to GitHub)
+PERSONAL_USAGE.local.md
+*.local.md
+
+# Runtime cleanup logs
+*.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
