@@ -2,7 +2,7 @@
 
 > 面向 **Windows 重度 AI 开发者** 的零依赖单文件 CLI 清理器：覆盖国内外主流 AI IDE 与 Agent，严防 NTFS Junction 穿透，内置高危记忆/技能/数据库白名单，默认 `--dry-run` 只读预览。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Dependencies: Zero](https://img.shields.io/badge/Dependencies-0%20(Stdlib%20Only)-brightgreen.svg)](src/clean_ai_caches.py)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6.svg)](#)
@@ -142,4 +142,4 @@ python -m unittest discover -s tests -v
 
 ## 安全免责声明
 
-本项目以 [MIT License](LICENSE) 开源提供（"AS IS"）。尽管脚本内置了默认 `--dry-run`、高危资产白名单、NTFS ReparsePoint 防穿透与单元测试校验，**在执行 `--apply` 前仍请务必审阅 `--dry-run` 输出清单**，并确保重要工作数据已做好备份。作者不对因用户修改白名单或不当执行造成的任何数据损失承担责任。
+本项目自本次提交起采用 [MITNC-1.0](LICENSE)（Source-available 协议），非传统 OSI 开源协议。尽管脚本内置了默认 `--dry-run`、高危资产白名单、NTFS ReparsePoint 防穿透与单元测试校验，**在执行 `--apply` 前仍请务必审阅 `--dry-run` 输出清单**，并确保重要工作数据已做好备份。作者不对因用户修改白名单或不当执行造成的任何数据损失承担责任。
